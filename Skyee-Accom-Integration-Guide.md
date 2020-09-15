@@ -62,19 +62,19 @@ merchantId=8731769123&appId=758353&payType=offlineTransfer&orderId=12345-1234576
 ```
 In the POST, the following parameters will be sent:
 
-*  merchantId
-*  appId
-*  payType
-*  orderId
-*  orderTime
-*  orderStatus
-*  errorCode
-*  errorMsg
-*  sign
+* merchantId
+* appId
+* payType
+* orderId
+* orderTime
+* orderStatus
+* errorCode
+* errorMsg
+* sign
 
 For order status  
 
-*  paid: the amount of CNY has been well received.
+* paid: the amount of CNY has been well received.
 * paymentFailed: within 48 hours the payment is not received, please be noted the notifiction itself may be sent after 48 hours timeframe.
 * refund: for some reason Skyee has to make a refund to the student
 * paymentSent: the payment has been sent to the merchant
