@@ -57,7 +57,7 @@ Skyee needs a URL endpoint which Skyee could send payment notification
 ```
 POST "notificationUrl" HTTP/1.1 Content-Type: application/x-www-form-urlencoded
 
-merchantId=8731769123&appId=758353&payType=offlineTransfer&ordernId=12345-12345767-12345677&orderTime=20200901020101&orderStatus=paid&errorCode=xxx&errorMsg=xxx&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI    
+merchantId=8731769123&appId=758353&payType=offlineTransfer&orderId=12345-12345767-12345677&orderTime=20200901020101&orderStatus=paid&errorCode=xxx&errorMsg=xxx&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI    
 ```
 In the POST, the following parameters will be sent:
 
