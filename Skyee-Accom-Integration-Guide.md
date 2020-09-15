@@ -15,7 +15,7 @@ With the above information ready, a general payment process would be 
    1. You use all the information that you are given to create a link, where your payer will click and be brought to a Skyee hosted web page. Link format is like the following:
 
 ``` 
-https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appid=984342&orderId=12345-12345767-12345677&orderTime=20200901020101&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
+https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appid=984342&orderId=12345-12345767-12345677&orderTime=20200901020101&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&notificationUrl=https://merchant.com&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
 ```
 
 2. Within the Skyee hosted web page, Skyee will display the following information to the payer:
@@ -33,15 +33,16 @@ https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appid=984342&ord
 ```
 https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&orderId=12345-12345767-12345677&orderTime=20200901020101&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
 ```
-*  merchantId: a unique ID given by Skyee to identify the merchant
-*  appid: each accommodation company’s ID, issued after KYCC done
-*  orderId: the merchant’s order number
-*  orderTime: when is this order created,For example 20171117020101
-*  c1: Original currency in GBP/USD/AUD/NZD/EUR
-*  c2: Collection currency which will be CNY
-*  amt1: Original amount to display to the student  
-*  amt2: CNY collection amount which Skyee will collect from the student  
-*  sign: Signature encrypted using RSA(SHA1WithRSA) signature。
+* merchantId: a unique ID given by Skyee to identify the merchant
+* appid: each accommodation company’s ID, issued after KYCC done
+* orderId: the merchant’s order number
+* orderTime: when is this order created,For example 20171117020101
+* c1: Original currency in GBP/USD/AUD/NZD/EUR
+* c2: Collection currency which will be CNY
+* amt1: Original amount to display to the student  
+* amt2: CNY collection amount which Skyee will collect from the student  
+* notificationUrl: The URL where we will push async notifications, so the merchant could receive payment result if it's generated a bit later. 
+* sign: Signature encrypted using RSA(SHA1WithRSA) signature。
 ```
 amt1=1023111&amt2=9484213&appid=984342&c1=GBP&c2=CNY&merchantId=123&orderId=12345-12345767-12345677&orderTime=20200901020101
 ```
@@ -77,3 +78,5 @@ For order status  
 * paymentFailed: within 48 hours the payment is not received, please be noted the notifiction itself may be sent after 48 hours timeframe.
 * refund: for some reason Skyee has to make a refund to the student
 * paymentSent: the payment has been sent to the merchant
+
+
