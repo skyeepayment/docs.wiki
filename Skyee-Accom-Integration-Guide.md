@@ -1,6 +1,5 @@
 
-  <div class="stackedit__html">
-# Skyee Accommodation / Tuition Integration Guide (Offline Bank Transfer)
+#  Skyee Accommodation / Tuition Integration Guide (Offline Bank Transfer) 
 > 
 > 
 > Note: This guide is intended to be used for integration with Skyee’s Accommodation/Tuition collection service via Offline Bank Transfer.
