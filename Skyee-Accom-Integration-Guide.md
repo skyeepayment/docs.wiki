@@ -38,9 +38,9 @@ https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&ord
 * orderId: the merchant’s order number. required
 * orderTime: when is this order created,For example 20171117020101. required
 * productId: the accommodation's productId is 10000. required 
-* c1: Original currency in GBP/USD/AUD/NZD/EUR. not required
+* c1: Original currency in GBP/USD/AUD/NZD/EUR. required
 * c2: Collection currency which will be CNY. required
-* amt1: Original amount to display to the student. not required  
+* amt1: Original amount to display to the student. required  
 * amt2: CNY collection amount which Skyee will collect from the student. required   
 * notificationUrl: The URL where we will push async notifications, so the merchant could receive payment result if it's generated a bit later. 
 * sign: Signature encrypted using RSA(SHA1WithRSA) signature。
