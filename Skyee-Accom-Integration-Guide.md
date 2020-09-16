@@ -34,7 +34,7 @@ https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&ord
 https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&orderId=12345-12345767-12345677&orderTime=20200901020101&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
 ```
 * merchantId: a unique ID given by Skyee to identify the merchant
-* appid: each accommodation company’s ID, issued after KYCC done
+* appId: each accommodation company’s ID, issued after KYCC done
 * orderId: the merchant’s order number
 * orderTime: when is this order created,For example 20171117020101
 * c1: Original currency in GBP/USD/AUD/NZD/EUR
@@ -44,7 +44,7 @@ https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&ord
 * notificationUrl: The URL where we will push async notifications, so the merchant could receive payment result if it's generated a bit later. 
 * sign: Signature encrypted using RSA(SHA1WithRSA) signature。
 ```
-amt1=1023111&amt2=9484213&appid=984342&c1=GBP&c2=CNY&merchantId=123&orderId=12345-12345767-12345677&orderTime=20200901020101
+amt1=1023111&amt2=9484213&appId=984342&c1=GBP&c2=CNY&merchantId=123&orderId=12345-12345767-12345677&orderTime=20200901020101
 ```
 
 RSA(SHA1WithRSA) signature logic:
