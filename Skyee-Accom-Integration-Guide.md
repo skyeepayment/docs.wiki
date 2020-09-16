@@ -52,7 +52,7 @@ RSA(SHA1WithRSA) signature logic:
 1. The signature string consists of key-value pairs for non-empty fields.
 2. All fields participating in the signature, sorted by the Ascii code of the field name, are concatenated into a string using the key-value pair format of the URL (i.e., key1=value1&Key2=value2).
 3. The merchant sign the signature string using the merchant's RSA private key. (Example: sign=rsa(string.getbyte("utf-8"),cusRsaPrivateKey); )
-4. The merchant appends the signature to the "sign" field in the URL, which will be verified by Skyee using the merchant's public RSA key.
+4. The merchant appends the signature to the "sign" field in the URL, which will be verified by Skyee using the merchant's public RSA key(Cert Format:PKCS#8 Pem).
 
 ## Notification:
 Skyee needs a URL endpoint which Skyee could send payment notification to. It’s a POST request to inform the merchant of the payment status, a code sample would be like following:
