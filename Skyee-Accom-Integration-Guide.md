@@ -15,7 +15,7 @@ With the above information ready, a general payment process would be 
    1. You use all the information that you are given to create a link, where your payer will click and be brought to a Skyee hosted web page. Link format is like the following:
 
 ``` 
-https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&orderId=12345-12345767-12345677&orderTime=20200901020101&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&productId=10000&notificationUrl=https://merchant.com&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
+https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&orderId=12345-12345767-12345677&orderTime=15583942134&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&productId=10000&notificationUrl=https://merchant.com&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
 ```
 
 2. Within the Skyee hosted web page, Skyee will display the following information to the payer:
@@ -31,12 +31,12 @@ https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&ord
 
 ##  Parameter details:
 ```
-https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&orderId=12345-12345767-12345677&orderTime=20200901020101&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
+https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&orderId=12345-12345767-12345677&orderTime=15583942134&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
 ```
 * merchantId: a unique ID given by Skyee to identify the merchant. required
 * appId: each accommodation company’s ID, issued after KYCC done. required
 * orderId: the merchant’s order number. required
-* orderTime: when is this order created,For example 20171117020101. required
+* orderTime: when is this order created,UTC. Timestamp, e.g. 15583942134. required
 * productId: the accommodation's productId is 10000. required 
 * c1: Original currency in GBP/USD/AUD/NZD/EUR. required
 * c2: Collection currency which will be CNY. required
@@ -45,7 +45,7 @@ https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&ord
 * notificationUrl: The URL where we will push async notifications, so the merchant could receive payment result if it's generated a bit later. 
 * sign: Signature encrypted using RSA(SHA1WithRSA) signature。
 ```
-amt1=1023111&amt2=9484213&appId=984342&c1=GBP&c2=CNY&merchantId=123&orderId=12345-12345767-12345677&orderTime=20200901020101&productId=10000
+amt1=1023111&amt2=9484213&appId=984342&c1=GBP&c2=CNY&merchantId=123&orderId=12345-12345767-12345677&orderTime=15583942134&productId=10000
 ```
 
 RSA(SHA1WithRSA) signature logic:
