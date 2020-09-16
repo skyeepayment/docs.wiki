@@ -31,7 +31,7 @@ https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&ord
 
 ##  Parameter details:
 ```
-https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&orderId=12345-12345767-12345677&orderTime=15583942134&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
+https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&orderId=12345-12345767-12345677&orderTime=15583942134&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&productId=10000&notificationUrl=https://merchant.com&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
 ```
 * merchantId: a unique ID given by Skyee to identify the merchant. required
 * appId: each accommodation company’s ID, issued after KYCC done. required
@@ -45,7 +45,7 @@ https://pay.skyeepayment.com/pay/offlinetransfer?merchantId=123&appId=984342&ord
 * notificationUrl: The URL where we will push async notifications, so the merchant could receive payment result if it's generated a bit later. 
 * sign: Signature encrypted using RSA(SHA1WithRSA) signature。
 ```
-amt1=1023111&amt2=9484213&appId=984342&c1=GBP&c2=CNY&merchantId=123&orderId=12345-12345767-12345677&orderTime=15583942134&productId=10000
+amt1=1023111&amt2=9484213&appId=984342&c1=GBP&c2=CNY&merchantId=123&notificationUrl=https://merchant.com&orderId=12345-12345767-12345677&orderTime=15583942134&productId=10000
 ```
 
 RSA(SHA1WithRSA) signature logic:
@@ -60,7 +60,7 @@ Skyee needs a URL endpoint which Skyee could send payment notification
 ```
 POST "notificationUrl" HTTP/1.1 Content-Type: application/x-www-form-urlencoded
 
-merchantId=8731769123&appId=758353&payType=offlineTransfer&orderId=12345-12345767-12345677&orderTime=20200901020101&productId=10000&orderStatus=paid&errorCode=xxx&errorMsg=xxx&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI    
+merchantId=8731769123&appId=758353&payType=offlineTransfer&orderId=12345-12345767-12345677&orderTime=15583942134&productId=10000&orderStatus=paid&errorCode=xxx&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI    
 ```
 In the POST, the following parameters will be sent:
 
@@ -72,7 +72,6 @@ In the POST, the following parameters will be sent:
 * productId
 * orderStatus
 * errorCode
-* errorMsg
 * sign
 
 For order status  
