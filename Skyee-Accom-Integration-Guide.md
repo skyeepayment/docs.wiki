@@ -77,7 +77,7 @@ In the POST, the following parameters will be sent:
 For order status  
 
 * paid: the amount of CNY has been well received.
-* paymentFailed: within 48 hours the payment is not received, please be noted the notifiction itself may be sent after 48 hours timeframe.
+* paymentFailed: within 48 hours the payment is not received, please be noted the notification itself may be sent after 48 hours timeframe.
 * refund: for some reason Skyee has to make a refund to the student
 * paymentSent: the payment has been sent to the merchant
 
