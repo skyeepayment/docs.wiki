@@ -36,6 +36,7 @@ https://pay.skyeepayment.com/web/pay?merchantId=123&appId=984342&orderId=12345-1
 * merchantId: a unique ID given by Skyee to identify the merchant. required
 * appId: each accommodation company’s ID, issued after KYCC done. required
 * orderId: the merchant’s order number. required
+* payType: This is the payment method option. 
 * orderTime: when is this order created,UTC. Timestamp, e.g. 15583942134. required
 * productId: the accommodation's productId is 10000. required 
 * c1: Original currency in GBP/USD/AUD/NZD/EUR. required
