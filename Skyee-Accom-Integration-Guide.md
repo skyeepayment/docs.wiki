@@ -34,7 +34,7 @@ https://pay.skyeepayment.com/web/pay?merchantId=123&appId=984342&orderId=12345-1
 https://pay.skyeepayment.com/web/pay?merchantId=123&appId=984342&orderId=12345-12345767-12345677&orderTime=15583942134&c1=GBP&c2=CNY&amt1=1023111&amt2=9484213&productId=10000&notificationUrl=https://merchant.com&sign=URgwbxHfL%2FE3YNiIBpP0vbL1UPtvbsqfAvGMpLFo5nIW2Bq786Mi0uLrvsI
 ```
 * merchantId: a unique ID given by Skyee to identify the merchant. required
-* appId: each accommodation company’s ID, issued after KYCC done. required
+* appId: a unique ID for each company, one company may have multiple appID to identify differnet payment methods/products/scenarios, issued after KYCC done. required
 * orderId: the merchant’s order number. required
 * payType: This is the payment method option. 
 * orderTime: when is this order created,UTC. Timestamp, e.g. 15583942134. required
